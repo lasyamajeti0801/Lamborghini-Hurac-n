@@ -1,0 +1,19 @@
+# Raw source clips, archives, and unreferenced reference images
+*.zip
+*.mp4
+clip1-jpg-frames/
+clip2-jpg-frames/
+clip3-jpg-frames/
+flowclip-jpg-frames/
+car image.png
+e1.png
+e2.png
+k1.png
+k2.png
+k3.png
+k4.png
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
